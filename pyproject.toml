@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "shorts-forge"
+version = "0.1.0"
+description = "Forge faceless explainer Shorts from a JSON script: neural voiceover, pure-code animation, bold captions."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "Pillow>=10",
+    "numpy>=1.24",
+    "edge-tts>=6.1",
+]
+
+[project.scripts]
+shorts-forge = "shorts_forge.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
